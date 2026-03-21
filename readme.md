@@ -1,3 +1,1 @@
-# Python Practical
-
-## Chapter - 1 Variables
+Python course content
